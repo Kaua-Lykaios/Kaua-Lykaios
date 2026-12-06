@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="./assets/abertura.gif" alt="Oi, eu sou o Kauã. Ciência da Computação, dados e automação." width="1080">
+  <a href="https://kaua-lykaios.github.io/Kaua-Lykaios/">
+    <img src="./assets/portfolio.gif" alt="Oi, eu sou o Kauã. Clique para explorar meu portfólio." width="1080">
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://kaua-lykaios.github.io/Kaua-Lykaios/">Explorar o portfólio completo</a></strong><br>
+  Cinco projetos, filtros por área e o estudo de caso Byte Eleitoral.
 </p>
 
 ## Curiosidade é o meu ponto de partida.
