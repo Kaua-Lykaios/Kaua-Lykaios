@@ -1,5 +1,7 @@
 ![Oi, eu sou o Kauã.](./assets/abertura.gif)
 
+**[Abrir meu portfólio interativo](https://kaua-lykaios.github.io/Kaua-Lykaios/)**
+
 ## Curiosidade é o meu ponto de partida.
 
 Estudo **Ciência da Computação**. Gosto de desmontar problemas, achar o que está fora do lugar e construir uma solução que eu consiga explicar.
