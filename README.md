@@ -34,6 +34,5 @@ Fora do teclado, sou do tipo que vai atrás da história inteira quando um livro
 
 ## Contato
 
-- [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-23a050211/): oportunidades, colaboração e demonstrações.
+- [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-23a050211/): oportunidades, colaboração e troca de ideias.
 - [GitHub](https://github.com/Kaua-Lykaios): perfil e repositórios.
-- Sugestões sobre o código: [issues do Data Detective AI](https://github.com/Kaua-Lykaios/Data-Detective-AI/issues) ou [do DocuMind AI](https://github.com/Kaua-Lykaios/DocuMind-AI/issues).
