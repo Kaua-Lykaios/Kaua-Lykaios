@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" role="img" aria-label="ESG Risk Model">
+<defs><linearGradient id="bg"><stop stop-color="#141d39"/><stop offset="1" stop-color="#233660"/></linearGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c9bcff" opacity=".28"/></pattern></defs>
+<rect x="1" y="1" width="958" height="140" rx="12" fill="url(#bg)" stroke="#607bb3"/><path d="M1 20v102" stroke="#c9bcff" stroke-width="5"/>
+<rect x="725" y="2" width="233" height="138" rx="10" fill="url(#dots)"/>
+<circle cx="846" cy="72" r="59" stroke="#c9bcff" stroke-opacity=".25" fill="#1a284d"/><circle cx="846" cy="72" r="52" stroke="#c9bcff" stroke-dasharray="2 5" stroke-opacity=".43" fill="none"/>
+<g transform="translate(812 39)" stroke="#c9bcff" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M34 16v19M10 48V35h48v13"/><rect x="24" y="2" width="20" height="14" rx="2"/><rect x="2" y="48" width="16" height="14" rx="2"/><rect x="50" y="48" width="16" height="14" rx="2"/></g>
+<text x="30" y="50" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#c9bcff">ANÁLISE DE RISCO  /  PYTHON</text><text x="29" y="104" font-family="sans-serif" font-size="49" font-weight="800" fill="#f0f4ff">ESG Risk Model</text></svg>

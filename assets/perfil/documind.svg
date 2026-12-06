@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" role="img" aria-label="DocuMind AI">
+<defs><linearGradient id="bg"><stop stop-color="#141d39"/><stop offset="1" stop-color="#233660"/></linearGradient><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a7e0ec" opacity=".28"/></pattern></defs>
+<rect x="1" y="1" width="958" height="140" rx="12" fill="url(#bg)" stroke="#607bb3"/><path d="M1 20v102" stroke="#a7e0ec" stroke-width="5"/>
+<rect x="725" y="2" width="233" height="138" rx="10" fill="url(#dots)"/>
+<circle cx="846" cy="72" r="59" stroke="#a7e0ec" stroke-opacity=".25" fill="#1a284d"/><circle cx="846" cy="72" r="52" stroke="#a7e0ec" stroke-dasharray="2 5" stroke-opacity=".43" fill="none"/>
+<g transform="translate(812 39)" stroke="#a7e0ec" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M8 18h37l12 12v32H8zM45 18v12h12M20 42h25M20 51h25M20 18V5h36l11 12v30H57"/></g>
+<text x="30" y="50" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#a7e0ec">DOCUMENTOS  /  PYTHON</text><text x="29" y="104" font-family="sans-serif" font-size="49" font-weight="800" fill="#f0f4ff">DocuMind AI</text></svg>
