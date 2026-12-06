@@ -13,7 +13,7 @@ Trabalho em **Windows e Linux** e uso **Python, SQL, Power BI, Excel e Databrick
 
 | Projeto | O que você encontra |
 | :--- | :--- |
-| **[Byte Eleitoral](./projetos/byte-eleitoral.md)** | Estudo de caso sobre comparecimento e abstenção em São Paulo nas eleições de 2018. |
+| **[Byte Eleitoral](https://github.com/Kaua-Lykaios/Byte-Eleitoral)** | Estudo de caso sobre comparecimento e abstenção em São Paulo nas eleições de 2018. |
 | **[ESG Risk Model](https://github.com/DyyFe/ESG-Risk-Model)** | Classificação de risco ESG de empresas do S&P 500 com uma árvore de decisão. |
 | **[Data Detective AI](https://github.com/Kaua-Lykaios/Data-Detective-AI)** | Verificações de qualidade dos dados antes de uma migração de ERP. |
 | **[DocuMind AI](https://github.com/Kaua-Lykaios/DocuMind-AI)** | Perguntas sobre PDFs com indicação do documento e da página de origem. |
